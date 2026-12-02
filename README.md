@@ -13,9 +13,12 @@ claude plugin install remix@remix
 
 ## Use
 
-1. Open https://remix.ethereum.org, sign in, open the AI assistant, pick **Your own Claude** in the model menu and switch it on.
-2. Start `claude` and type `/remix:start`. The first time, run `/mcp`, pick **remix**, choose **Authenticate** and sign in.
-3. Try `/remix:audit`, `/remix:write-contract`, `/remix:deploy` or just ask.
+1. Open https://app.staging.remix.live, sign in, open the AI assistant, pick **Your own Claude** in the model menu and switch it on.
+2. Sign Claude in to Remix (once):
+   - Claude Desktop / claude.ai: Customize → Connectors → **Remix** → **Connect**.
+   - Claude Code (terminal): run `/mcp`, pick **remix**, choose **Authenticate**.
+3. Type `/remix:start`.
+4. Try `/remix:audit`, `/remix:write-contract`, `/remix:deploy` or just ask.
 
 ## What you get
 
