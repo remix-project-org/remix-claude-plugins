@@ -15,16 +15,6 @@
         "solidity",
         "ethereum"
       ]
-    },
-    {
-      "name": "remix-live",
-      "source": "./plugins/remix-live",
-      "category": "development",
-      "tags": [
-        "solidity",
-        "ethereum",
-        "channels"
-      ]
     }
   ]
 }

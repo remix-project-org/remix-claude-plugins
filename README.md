@@ -17,9 +17,8 @@ claude plugin install remix@remix
 2. Start `claude` and type `/remix:start`. The first time, run `/mcp`, pick **remix**, choose **Authenticate** and sign in.
 3. Try `/remix:audit`, `/remix:write-contract`, `/remix:deploy` or just ask.
 
-## Plugins
+## What you get
 
-- **remix**: Remix tools, sub-agents (audit, gas, deploy, debug, dApp) and `/remix:*` commands. Recommended.
-- **remix-live** (experimental): also lets you chat from the Remix AI panel; needs a bridge token from Remix and Claude Code channels.
+Remix tools, specialist sub-agents (audit, gas, deploy, debug, dApp) and `/remix:*` commands. Works in Claude Code and Claude Desktop.
 
 Generated from [remix-project](https://github.com/remix-project-org/remix-project) `apps/remix-claude-bridge`. Do not edit by hand.
