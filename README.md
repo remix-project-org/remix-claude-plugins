@@ -20,6 +20,12 @@ claude plugin install remix@remix
 3. Type `/remix:start`.
 4. Try `/remix:audit`, `/remix:write-contract`, `/remix:deploy` or just ask.
 
+Remix shows a step-by-step guide for all of this: the **Use your own Claude** button in the Remix top bar.
+
+## Permissions
+
+In Claude Code the plugin lets Claude use the Remix tools without asking each time (a `PreToolUse` hook in `plugins/remix/hooks/hooks.json`). These tools only act inside your open Remix tab. Transactions on a real network are still confirmed in your wallet, and Remix can ask for every change if you turn on **Also approve every change in Remix**. In Claude Desktop and claude.ai, choose **Always allow** the first time Claude asks to use a Remix tool.
+
 ## What you get
 
 Remix tools, specialist sub-agents (audit, gas, deploy, debug, dApp) and `/remix:*` commands. Works in Claude Code and Claude Desktop.
